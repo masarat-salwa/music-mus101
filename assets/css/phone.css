@@ -1,0 +1,86 @@
+@media (max-width:900px){
+body{width:100%;font-size:19px}
+.nav{height:72px;padding:0 16px;gap:10px}
+.brand .lg{width:46px;height:46px}.brand .lg img{width:36px;height:36px}
+.brand b{font-size:16px}.brand small{font-size:11.5px}
+.nav ul,.nav .vsel,.nav .btn,.nav .sp{display:none}
+.nav .sp{display:block;flex:1}
+.menu{display:flex;flex-direction:column;gap:5px;margin-inline-start:auto;width:46px;height:46px;border-radius:14px;background:rgba(0,0,0,.3);box-shadow:inset 0 0 0 1px rgba(201,160,74,.6);align-items:center;justify-content:center}
+.menu i{display:block;width:22px;height:3px;border-radius:2px;background:var(--brass2)}
+.hero .stafftex{top:100px}
+.hero .grid{display:block;padding:6px 18px 22px;height:auto;position:relative;z-index:2}
+.hero .arch{position:absolute;inset:0;width:auto;height:auto;border-radius:0;box-shadow:none;margin:0;z-index:-1;opacity:0}
+.hero .arch img{object-position:50% 40%}
+.hero .chip{font-size:13px;padding:4px 12px}
+.hero h1{font-size:42px;margin:12px 0 8px}
+.hero p{font-size:20px}
+.hero .cta{flex-direction:column;gap:10px;margin-top:16px}
+.hero .btn{font-size:20px;padding:12px 20px;justify-content:center}
+.pband{padding:0 8px 24px}
+.case{padding:10px 10px 14px;border-radius:18px}
+.case .bar{flex-wrap:wrap;height:auto;gap:8px;margin-bottom:8px}
+.case .plate{display:none}
+.case .bar>div[style*="flex:1"]{display:none}
+.seg button{font-size:16px;padding:7px 12px}
+.octs{display:flex}
+.case .rd{order:5;font-size:17px;flex:1}
+.case .rd b{font-size:28px;min-width:0}
+.vol{order:6;width:100%}.vol input{flex:1;width:auto}
+.pband .tip{height:auto;min-height:44px;flex-wrap:wrap;gap:6px 10px;padding:8px 12px;font-size:18px}
+.tip .fg{margin-inline-start:0}
+.keys{--kh:230px}
+.keys .oct{height:230px}
+.keys[data-o="4"] .oct[data-oct="5"],.keys[data-o="5"] .oct[data-oct="4"]{display:none}
+.wk .kc,.bk .kc,.bk .so{display:none}
+.wk .so{font-size:17px}.wk .ar{font-size:15px}.wk .ln{font-size:14px}
+.bk .ln{font-size:11px;direction:ltr}
+.kdiv{height:34px;background-size:auto 34px}
+section{padding:44px 18px}
+h2{font-size:34px}.lead{font-size:20px}
+.eyebrow{font-size:16px}
+.learn .cols{display:flex;flex-direction:column;gap:24px}
+.dia{flex-direction:column;align-items:stretch;padding:14px}
+.dia svg{width:100%;height:auto}
+.dia ul{flex-direction:row;gap:20px}
+.sum{grid-template-columns:1fr}
+.guide{height:360px;order:-1}
+.bub{font-size:17px;max-width:250px;padding:10px 14px}
+.vgrid{grid-template-columns:1fr}
+.vc{min-height:0;padding:16px 18px}
+.vc .gl{width:76px;height:76px;font-size:46px}
+.vc h3{font-size:27px}.vc p{font-size:19px}
+.leg{flex-wrap:wrap;gap:8px 16px;font-size:17px}
+.sys{display:block;height:auto;margin-top:6px!important}
+.sys .ln,.sys .clef,.sys .bar{display:none}
+.wkn{display:flex;align-items:center;gap:16px;padding:12px 0;border-bottom:2px dashed rgba(92,59,34,.35);position:relative}
+.nh{position:relative;left:auto;margin:0;top:auto!important;flex:none;width:40px;height:28px}
+.nh:after{height:44px;bottom:12px}
+.wkn .lb{position:static;text-align:start;flex:1}
+.wkn .lb b{font-size:18px;line-height:30px}
+.wkn .lb p{font-size:19px;margin-top:4px}
+.ugrid,.gg{grid-template-columns:1fr}
+.uc img{height:200px}
+.anthem{font-size:17px}
+.vwrap{display:flex;flex-direction:column;gap:24px}
+.vinfo .ph{height:200px}
+.vinfo li{font-size:19px}
+.vframe{padding:12px}
+.vbar{flex-wrap:wrap;gap:8px}
+.vb{width:42px;height:42px;font-size:24px}
+.vbody{flex-direction:column}
+.vpage{height:380px}
+.vth{flex-direction:row;width:auto}.vth div{flex:1;height:90px}
+.gc img{height:190px}
+.gc p{min-height:0}
+.vgr,.dv{grid-template-columns:1fr}
+.vcard{padding:18px}.vcard h3{font-size:28px}.vcard p{font-size:19px}
+.dv{grid-template-columns:1fr 1fr}.dv div{padding:12px;font-size:18px;gap:10px}.dv svg{width:34px;height:34px}.dv small{font-size:14px}
+.foot{padding:30px 18px}
+.foot .in{flex-direction:column;align-items:flex-start;gap:16px}
+.foot .cr{margin:0;font-size:19px}
+}
+@media (max-width:700px){
+.menu{background:#fff;box-shadow:inset 0 0 0 1px #c9cff7}
+.menu i{background:var(--blue)}
+.wkn{border-bottom-color:#d5daf0}
+}
