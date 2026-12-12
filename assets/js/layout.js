@@ -9,7 +9,7 @@ const links=[['index.html','الرئيسية','home'],['piano.html','البيا�
 const nav=D.getElementById('nav');
 if(nav){
  nav.className='nav';
- nav.innerHTML=`<a class="brand" href="index.html"><div class="lg"><img src="assets/img/logo.png" alt=""></div><div><b>ثانوية سلوى · نظام المسارات</b><small>MUS 101 · آلة البيانو · مبتدئ</small></div></a>
+ nav.innerHTML=`<a class="brand" href="index.html"><div class="lg"><img src="assets/img/logo.png" alt=""></div><div><b>ثانوية سلوى · نظام المسارات</b><small>EL101 · آلة البيانو · مبتدئ</small></div></a>
  <ul>${links.map(l=>`<li class="${l[2]===page?'on':''}"><a href="${l[0]}">${l[1]}</a></li>`).join('')}</ul><div class="sp"></div>
  <button class="menu" aria-label="القائمة"><i></i><i></i><i></i></button>
  <span class="offl">يعمل بدون إنترنت</span><a class="btn" href="piano.html">اعزف الآن</a>`;
