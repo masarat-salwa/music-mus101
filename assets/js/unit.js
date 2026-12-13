@@ -36,7 +36,7 @@ function lessonHtml(u,l,i){
 }
 function render(){
  const [un,lid]=decodeURIComponent(location.hash.slice(1)||'1').split('/'); const u=M.units.find(x=>x.n==un)||M.units[0];
- document.title=u.title+' · MUS 101';
+ document.title=u.title+' · EL101';
  $('#uhead').innerHTML=`<div class="tabs">${M.units.map(x=>`<a href="#${x.n}" class="${x.n===u.n?'on':''}"><i style="background:${x.grad}">${x.n}</i>${x.title}</a>`).join('')}</div>
   <div class="uh"><div><span class="eyebrow">الوحدة ${u.n} · ص ${u.pages[0]} – ${u.pages[1]}</span><h1>${u.title}</h1><p>${u.intro}</p></div><img src="${IMG+u.img}" alt=""></div>`;
  $('#side').innerHTML=`<b>دروس الوحدة</b>${u.lessons.map((l,i)=>`<a href="#${u.n}/${l.id}" data-l="${l.id}"><i>${i+1}</i>${l.title}</a>`).join('')}<a class="ubk" href="book.html#${u.pages[0]}">افتح صفحات الوحدة ◂</a>`;
