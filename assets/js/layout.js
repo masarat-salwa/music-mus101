@@ -18,7 +18,7 @@ if(nav){
 const ft=D.getElementById('foot');
 if(ft){ ft.className='foot'; ft.innerHTML=`<div class="in"><div class="lg"><img src="assets/img/logo.png" alt=""></div>
  <div class="nm"><b>ثانوية سلوى · نظام المسارات</b><small>منطقة حولي التعليمية · وزارة التربية · دولة الكويت</small></div>
- <div class="cr"><span>المديرة: أ. شريفة الصقر</span><span>المديرات المساعدات: أ. إيمان عبدالوهاب جاسم عبدالله / أ. معالي عواد حربي الحيص</span><span><b>إعداد:</b> أ. بروج م. شعيب</span></div></div>
+ <div class="cr"><span>المديرة: أ. شريفة عبدالعزيز سعود الصقر</span><span>المديرات المساعدات: أ. إيمان عبدالوهاب جاسم عبدالله / أ. معالي عواد حربي الحيص</span><span><b>إعداد:</b> أ. بروج م. شعيب</span></div></div>
  <div class="credits">المحتوى من كتاب «آلة البيانو · مبتدئ · <span class="ltr">EL101</span>» – وزارة التربية، الطبعة الأولى <span class="ltr">2026-2027</span> · أصوات البيانو: <span class="ltr">Salamander Grand Piano (CC BY 3.0)</span></div>`; }
 /* fit: designed at 1440 CSS px; scale up on big screens (smartboard 1920/4K), scale down on small laptops; phone layout ≤900 */
 function fit(){ const w=D.documentElement.clientWidth,h=innerHeight; let z=1; if(w>900){ z=w/1440; if(D.body.dataset.fit==='screen') z=Math.min(z,Math.max(.6,h/920)); } D.body.style.zoom=z; D.body.style.marginInline=(w>900&&z*1440<w-2)?'auto':''; window.ZOOM=z; D.documentElement.classList.toggle('phone',w<=900); }
