@@ -168,7 +168,7 @@ $('#gtabs').innerHTML=`<a href="#" class="all">كل الأنشطة</a>`+M.games.
 function route(){ if(G._stop) G._stop(); if(G._ck) removeEventListener('keydown',G._ck);
  const id=location.hash.slice(1); $$('#gtabs a[data-g]').forEach(a=>a.classList.toggle('on',a.dataset.g===id));
  const g=M.games.find(x=>x.id===id);
- if(!g){ delete S.dataset.g; S.innerHTML=`<div class="ghd"><div><span class="eyebrow">ألعاب ومحاكاة</span><h1>العب وتعلّم · جرّب وشاهد</h1><p>ست ألعاب ومحاكاتان من دروس الكتاب. لا اختبارات ولا أوراق عمل.</p></div></div><div class="gg">${M.games.map(x=>`<a class="gc" href="#${x.id}"><img src="${IMG+x.img}" alt=""><span class="tag ${x.kind==='محاكاة'?'sim':''}">${x.kind}</span><div class="bd"><h3>${x.name}</h3><p>${x.d}</p><div class="play">${x.kind==='محاكاة'?'جرّب':'ابدأ اللعب'}</div></div></a>`).join('')}</div>`; return; }
+ if(!g){ delete S.dataset.g; S.innerHTML=`<div class="ghd"><div><span class="eyebrow">ألعاب ومحاكاة</span><h1>العب وتعلّم · جرّب وشاهد</h1><p>ست ألعاب ومحاكاتان من إعداد الموقع على دروس الدليل. لا اختبارات ولا أوراق عمل.</p></div></div><div class="gg">${M.games.map(x=>`<a class="gc" href="#${x.id}"><img src="${IMG+x.img}" alt=""><span class="tag ${x.kind==='محاكاة'?'sim':''}">${x.kind}</span><div class="bd"><h3>${x.name}</h3><p>${x.d}</p><div class="play">${x.kind==='محاكاة'?'جرّب':'ابدأ اللعب'}</div></div></a>`).join('')}</div>`; return; }
  if(location.hash!=='#practice'&&document.getElementById('pc')) location.reload();
  S.dataset.g=id; G[id](g); scrollTo(0,0);
 }

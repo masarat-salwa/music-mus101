@@ -21,13 +21,13 @@ const R={
  acc:()=>`<div class="accs">${[['♯','الدييز','ترفع الصوت نصف تون.','F4','F♯4','فا ← فا دييز'],['♭','البيمول','تخفض الصوت نصف تون.','B4','A♯4','سي ← سي بيمول'],['♮','البيكار','علامة إلغاء، فائدتها إلغاء علامة التحويل.','F♯4','F4','فا دييز ← فا']].map(a=>`<button class="acc" data-a="${a[3]}" data-b="${a[4]}"><span class="mus">${a[0]}</span><b>${a[1]}</b><p>${a[2]}</p><small>${a[5]} · اضغط لتسمع</small></button>`).join('')}</div>`,
  hands:()=>`<div class="hands"><div><b>اليد اليسرى</b><span class="ltr">${[5,4,3,2,1].map(n=>`<i>${n}</i>`).join('')}</span></div><div><b>اليد اليمنى</b><span class="ltr">${[1,2,3,4,5].map(n=>`<i>${n}</i>`).join('')}</span></div></div>`,
  scale:b=>`<div class="scl"><svg class="sseq" data-seq="${b.seq.join(',')}" data-f="${b.f.join(',')}"></svg><div class="acts"><button class="btn ghost lis">استمع</button><a class="btn" href="play.html#practice">اعزفه في غرفة التدريب</a></div></div>`,
- book:b=>`<h4 class="bh">صفحات الكتاب</h4><div class="bthumbs">${b.p.map(p=>`<a href="book.html#${p}"><img src="assets/book/t${pad(p)}.jpg" alt="" loading="lazy"><span>ص ${p}</span></a>`).join('')}</div>`,
+ book:b=>`<h4 class="bh">صفحات الدليل</h4><div class="bthumbs">${b.p.map(p=>`<a href="book.html#${p}"><img src="assets/book/t${pad(p)}.jpg" alt="" loading="lazy"><span>ص ${p}</span></a>`).join('')}</div>`,
  pieces:b=>`<div class="pieces">${b.x.map(p=>`<a href="book.html#${p[2]}"><b class="${/[a-z]/i.test(p[0])?'ltr':''}">${p[0]}</b><span>${p[1]}</span><small>ص ${p[2]} ◂</small></a>`).join('')}</div>`,
  timeline:b=>`<div class="tl">${b.x.map((e,i)=>`<div style="--i:${i}"><b>${e[0]}</b><span class="ltr">${e[1]} – ${e[2]}</span></div>`).join('')}</div>`,
  facts:b=>`<div class="facts">${b.x.map(f=>`<div><b class="ltr">${f[0]}</b><span>${f[1]}</span></div>`).join('')}</div>`
 };
 function lessonHtml(u,l,i){
- const acts=[]; if(l.game) acts.push(`<a class="btn" href="play.html#${l.game}">العب: ${G[l.game].name}</a>`); if(l.sim) acts.push(`<a class="btn" href="play.html#${l.sim}">جرّب: ${G[l.sim].name}</a>`); if(l.piano) acts.push(`<a class="btn ghost" href="piano.html">افتح البيانو</a>`); acts.push(`<a class="btn ghost" href="book.html#${l.page}">صفحة الكتاب ${l.page}</a>`);
+ const acts=[]; if(l.game) acts.push(`<a class="btn" href="play.html#${l.game}">العب: ${G[l.game].name}</a>`); if(l.sim) acts.push(`<a class="btn" href="play.html#${l.sim}">جرّب: ${G[l.sim].name}</a>`); if(l.piano) acts.push(`<a class="btn ghost" href="piano.html">افتح البيانو</a>`); acts.push(`<a class="btn ghost" href="book.html#${l.page}">صفحة الدليل ${l.page}</a>`);
  return `<section class="les" id="l-${l.id}"><div class="lh"><span class="no" style="background:${u.grad}">${u.n}.${i+1}</span><h2>${l.title}</h2><a class="pgc" href="book.html#${l.page}">ص ${l.page}</a></div>
  <div class="lb">${l.blocks.map(b=>R[b.t]?R[b.t](b):'').join('')}</div>
  <div class="gd"><img src="${IMG}g_guide.jpg" alt=""><div><small>الشخصية المرشدة</small><p>${l.guide}</p></div></div>
@@ -36,7 +36,7 @@ function lessonHtml(u,l,i){
 }
 function render(){
  const [un,lid]=decodeURIComponent(location.hash.slice(1)||'1').split('/'); const u=M.units.find(x=>x.n==un)||M.units[0];
- document.title=u.title+' · EL101';
+ document.title=u.title+' · MUS101';
  $('#uhead').innerHTML=`<div class="tabs">${M.units.map(x=>`<a href="#${x.n}" class="${x.n===u.n?'on':''}"><i style="background:${x.grad}">${x.n}</i>${x.title}</a>`).join('')}</div>
   <div class="uh"><div><span class="eyebrow">الوحدة ${u.n} · ص ${u.pages[0]} – ${u.pages[1]}</span><h1>${u.title}</h1><p>${u.intro}</p></div><img src="${IMG+u.img}" alt=""></div>`;
  $('#side').innerHTML=`<b>دروس الوحدة</b>${u.lessons.map((l,i)=>`<a href="#${u.n}/${l.id}" data-l="${l.id}"><i>${i+1}</i>${l.title}</a>`).join('')}<a class="ubk" href="book.html#${u.pages[0]}">افتح صفحات الوحدة ◂</a>`;
